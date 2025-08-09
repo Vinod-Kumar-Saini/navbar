@@ -9,7 +9,7 @@ body, html {
   scroll-behavior: smooth;
   font-family: Arial, sans-serif;
   overflow-x: hidden;
-  /* background-color: #2d545e; */
+
   background-image: linear-gradient(120deg, #a1c4fd 0%, #c2e9fb 100%);
 }
 
@@ -58,6 +58,8 @@ header {
 }
 
 /* Icons in header */
+
+
 #ul1 i {
   position: relative;
   display: inline-block;
@@ -91,6 +93,7 @@ header {
 
 /* Main nav (desktop) */
 ul {
+  margin-top: 15px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -185,10 +188,11 @@ ul li {
 }
 
 /* Responsive */
-@media (max-width: 600px) {
-  ul {
+@media (max-width: 700px) {
+  ul li{
     display: none;
   }
+  
   #icon {
     display: block;
   }
@@ -198,6 +202,43 @@ ul li {
 }
 
 
+
+  .search-box {
+    position: relative;
+    width: 300px;
+  }
+
+  .search-box input {
+    width: 100%;
+    padding: 10px 45px 10px 15px; /* space for the icon */
+    font-size: 16px;
+    border: 2px solid #ccc;
+    border-radius: 25px;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+  }
+
+  .search-box input:focus {
+    border-color: #007BFF;
+    box-shadow: 0 0 8px rgba(0, 123, 255, 0.3);
+  }
+
+  .search-box button {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    font-size: 18px;
+    color: #555;
+    cursor: pointer;
+    padding: 0;
+  }
+
+  .search-box button:hover {
+    color: #007BFF;
+  }
 
 
 
